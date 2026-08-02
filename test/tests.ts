@@ -1,4 +1,4 @@
-import { is } from '@magic/test'
+import { is, Test } from '@magic/test'
 import { bodyTags, headTags, svgTags, tags } from '../src/index.js'
 
 const headTagCount = 6
@@ -17,4 +17,4 @@ export default [
   { fn: is.ln(bodyTags), expect: bodyTagCount, info: `there are ${bodyTagCount} bodyTags` },
   { fn: is.ln(headTags), expect: headTagCount, info: `there are ${headTagCount} headTags` },
   { fn: is.ln(svgTags), expect: svgTagCount, info: `there are ${svgTagCount} svgTags` },
-]
+] satisfies Test[]
