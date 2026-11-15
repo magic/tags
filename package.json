@@ -43,10 +43,10 @@
     "@magic-modules/no-spy": "0.0.9",
     "@magic-modules/pre": "0.0.12",
     "@magic-themes/docs": "0.0.15",
-    "@magic/core": "0.0.160",
-    "@magic/format": "0.0.75",
-    "@magic/test": "0.3.27",
-    "typescript": "6.0.3"
+    "@magic/core": "0.0.161",
+    "@magic/format": "0.0.79",
+    "@magic/test": "0.3.55",
+    "typescript": "npm:@typescript/typescript6"
   },
   "keywords": [
     "html",
@@ -61,6 +61,6 @@
   ],
   "allowScripts": {
     "canvas@3.2.3": true,
-    "@swc/core@1.15.46": true
+    "@swc/core@1.15.47": true
   }
 }
