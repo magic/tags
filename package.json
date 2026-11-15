@@ -43,7 +43,9 @@
     "test": "t --exclude docs docsrc example config.js",
     "calls": "calls",
     "tsc": "tsc --noEmit",
-    "check": "npm run tsc"
+    "tsc:test": "tsc --noEmit -p tsconfig.test.json",
+    "lint": "lint",
+    "check": "npm run tsc && npm run tsc:test && npm run lint"
   },
   "devDependencies": {
     "@magic-modules/light-switch": "0.0.12",
@@ -52,6 +54,7 @@
     "@magic-themes/docs": "0.0.15",
     "@magic/core": "0.0.161",
     "@magic/format": "0.0.79",
+    "@magic/lint": "0.0.5",
     "@magic/test": "0.3.55",
     "typescript": "npm:@typescript/typescript6"
   },
