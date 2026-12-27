@@ -400,7 +400,12 @@ import tags, { bodyTags, headTags, svgTags } from '@magic/tags'
 
       h2('Sources'),
       p('html elements list and docs extracted from'),
-      p(Link({ to: 'https://www.html.am/tags/', text: 'html.am' })),
+      p(
+        Link({
+          to: 'https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements',
+          text: 'Mozilla Developer Docs',
+        }),
+      ),
 
       p('svg element list and docs extracted from'),
       p(
