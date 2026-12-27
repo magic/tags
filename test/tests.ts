@@ -1,4 +1,5 @@
-import { is, Test } from '@magic/test'
+import { is, type Test } from '@magic/test'
+
 import { bodyTags, headTags, svgTags, tags } from '../src/index.js'
 
 const headTagCount = 6
