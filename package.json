@@ -1,6 +1,6 @@
 {
   "name": "@magic/tags",
-  "version": "0.0.17",
+  "version": "0.0.18",
   "description": "exports arrays of all html and svg tags.",
   "keywords": [
     "html",
