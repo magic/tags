@@ -101,6 +101,10 @@ update dependencies
 - add @magic/lint
 - update dependencies
 
-##### 0.0.18 - unreleased
+##### 0.0.18
+
+- update dependencies
+
+##### 0.0.19 - unreleased
 
 ...
